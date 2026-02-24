@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Origins</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+}
+
+nav{
+background:#000;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+position:fixed;
+width:100%;
+top:0;
+}
+
+nav h1{
+color:#00A2FF;
+font-size:32px;
+font-weight:900;
+letter-spacing:2px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:700;
+font-size:16px;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+}
+
+.hero h2{
+font-size:70px;
+font-weight:900;
+color:#00A2FF;
+}
+
+.hero p{
+margin-top:15px;
+font-size:20px;
+}
+
+section{
+padding:100px 50px;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+font-weight:900;
+margin-bottom:60px;
+color:#00A2FF;
+}
+
+.catalogo{
+display:flex;
+justify-content:center;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.producto{
+text-align:center;
+max-width:350px;
+}
+
+.producto img{
+width:100%;
+}
+
+.producto h3{
+margin-top:20px;
+font-size:22px;
+font-weight:800;
+}
+
+.contacto{
+text-align:center;
+font-size:18px;
+}
+
+.contacto a{
+color:#00A2FF;
+text-decoration:none;
+font-weight:700;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:30px;
+color:#00A2FF;
+margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>ORIGINS</h1>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#catalogo">Catálogo</a></li>
+<li><a href="#nosotros">Sobre Nosotros</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+<div class="hero" id="inicio">
+<h2>ORIGINS</h2>
+<p>Donde nace tu estilo.</p>
+</div>
+
+<section id="catalogo">
+<h2 class="section-title">Catálogo</h2>
+
+<div class="catalogo">
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=800" alt="Hoodie Oversized">
+<h3>Hoodie Oversized Origins</h3>
+</div>
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1602293589930-45aad59ba3ab?q=80&w=800" alt="Jean Balloon Fit Negro">
+<h3>Jean Balloon Fit Negro</h3>
+</div>
+
+</div>
+</section>
+
+<section id="nosotros">
+<h2 class="section-title">Sobre Nosotros</h2>
+<p style="text-align:center;max-width:700px;margin:auto;font-size:18px;">
+Origins es una marca que busca que tú veas, sientas y vivas una obra de arte en tu cuerpo.
+</p>
+</section>
+
+<section id="contacto">
+<h2 class="section-title">Contacto</h2>
+<div class="contacto">
+<p>WhatsApp: <a href="https://wa.me/573112023101" target="_blank">3112023101</a></p>
+<p>Instagram: <a href="https://instagram.com/origins_urban_style" target="_blank">@origins_urban_style</a></p>
+<p>TikTok: <a href="https://tiktok.com/@origins_urban_style_" target="_blank">@origins_urban_style_</a></p>
+</div>
+</section>
+
+<footer>
+© 2026 Origins - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
